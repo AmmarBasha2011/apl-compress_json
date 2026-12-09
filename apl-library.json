@@ -1,20 +1,20 @@
 {
-  "name": "compress_json",
-  "package": "compress_json",
-  "version": "1.0.0",
-  "title": "مكتبة compress_json — مكتبة compress_json للغة APL للغة APL",
-  "description": "مكتبة compress_json للغة APL. كلمات عربية للغة APL تلف حزمة compress_json.",
-  "entry": "compress_json_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "compress_json"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "compress_json"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-compress_json"
+ "name": "compress_json",
+ "package": "compress_json",
+ "version": "1.0.0",
+ "title": "مكتبة compress_json للغة APL",
+ "description": "مكتبة compress_json للغة APL. كلمات عربية للغة APL تلف حزمة compress_json.",
+ "entry": "compress_json_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "compress_json"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "compress_json"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-compress_json"
 }
