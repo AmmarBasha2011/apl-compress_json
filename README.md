@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة compress_json للغة APL
 
 مكتبة compress_json للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `compress_json`.
